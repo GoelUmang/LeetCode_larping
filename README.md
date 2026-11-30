@@ -298,6 +298,7 @@ Collection of LeetCode questions solved
 | ------- | ------- |
 | [0130-surrounded-regions](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0130-surrounded-regions/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
+| [2076-process-restricted-friend-requests](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2076-process-restricted-friend-requests/) | Hard |
 ## Treap
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -362,4 +363,8 @@ Collection of LeetCode questions solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1025-divisor-game](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1025-divisor-game/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2076-process-restricted-friend-requests/) | Hard |
 <!---LeetCode Topics End-->

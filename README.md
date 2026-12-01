@@ -115,6 +115,7 @@ Collection of LeetCode questions solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0187-repeated-dna-sequences](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0187-repeated-dna-sequences/) | Medium |
+| [0264-ugly-number-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0264-ugly-number-ii/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0480-sliding-window-median](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/0480-sliding-window-median/) | Hard |
 | [0531-lonely-pixel-i](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0531-lonely-pixel-i/) | Medium |
@@ -149,6 +150,7 @@ Collection of LeetCode questions solved
 | [0050-powx-n](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0050-powx-n/) | Medium |
 | [0171-excel-sheet-column-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0171-excel-sheet-column-number/) | Easy |
 | [0263-ugly-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0263-ugly-number/) | Easy |
+| [0264-ugly-number-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0264-ugly-number-ii/) | Medium |
 | [0367-valid-perfect-square](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0367-valid-perfect-square/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0492-construct-the-rectangle](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0492-construct-the-rectangle/) | Easy |
@@ -239,6 +241,7 @@ Collection of LeetCode questions solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0198-house-robber](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0198-house-robber/) | Medium |
+| [0264-ugly-number-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0264-ugly-number-ii/) | Medium |
 | [0487-max-consecutive-ones-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0487-max-consecutive-ones-ii/) | Medium |
 | [0740-delete-and-earn](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0740-delete-and-earn/) | Medium |
 | [1025-divisor-game](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1025-divisor-game/) | Easy |
@@ -278,6 +281,7 @@ Collection of LeetCode questions solved
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0264-ugly-number-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0264-ugly-number-ii/) | Medium |
 | [0480-sliding-window-median](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/0480-sliding-window-median/) | Hard |
 | [0692-top-k-frequent-words](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0692-top-k-frequent-words/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/1606-find-servers-that-handled-most-number-of-requests/) | Hard |

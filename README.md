@@ -17,6 +17,7 @@ Collection of LeetCode questions solved
 | [0485-max-consecutive-ones](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0485-max-consecutive-ones/) | Easy |
 | [0487-max-consecutive-ones-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0487-max-consecutive-ones-ii/) | Medium |
 | [0531-lonely-pixel-i](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0531-lonely-pixel-i/) | Medium |
+| [0645-set-mismatch](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0645-set-mismatch/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0692-top-k-frequent-words/) | Medium |
 | [0740-delete-and-earn](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0740-delete-and-earn/) | Medium |
 | [0860-lemonade-change](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0860-lemonade-change/) | Easy |
@@ -56,6 +57,7 @@ Collection of LeetCode questions solved
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0075-sort-colors/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [0645-set-mismatch](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0645-set-mismatch/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0692-top-k-frequent-words/) | Medium |
 | [0922-sort-array-by-parity-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0922-sort-array-by-parity-ii/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0976-largest-perimeter-triangle/) | Easy |
@@ -114,6 +116,7 @@ Collection of LeetCode questions solved
 | [0438-find-all-anagrams-in-a-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0480-sliding-window-median](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/0480-sliding-window-median/) | Hard |
 | [0531-lonely-pixel-i](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0531-lonely-pixel-i/) | Medium |
+| [0645-set-mismatch](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0645-set-mismatch/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0692-top-k-frequent-words/) | Medium |
 | [0740-delete-and-earn](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0740-delete-and-earn/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0904-fruit-into-baskets/) | Medium |
@@ -200,6 +203,7 @@ Collection of LeetCode questions solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0187-repeated-dna-sequences](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0187-repeated-dna-sequences/) | Medium |
+| [0645-set-mismatch](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0645-set-mismatch/) | Easy |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3644-maximum-k-to-sort-a-permutation/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |

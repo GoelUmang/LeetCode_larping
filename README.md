@@ -148,6 +148,7 @@ Collection of LeetCode questions solved
 | ------- | ------- |
 | [0050-powx-n](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0050-powx-n/) | Medium |
 | [0171-excel-sheet-column-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0171-excel-sheet-column-number/) | Easy |
+| [0263-ugly-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0263-ugly-number/) | Easy |
 | [0367-valid-perfect-square](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0367-valid-perfect-square/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0492-construct-the-rectangle](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0492-construct-the-rectangle/) | Easy |

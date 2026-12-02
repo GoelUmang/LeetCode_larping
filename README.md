@@ -305,6 +305,7 @@ Collection of LeetCode questions solved
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 | [1660-correct-a-binary-tree](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1660-correct-a-binary-tree/) | Medium |
 | [1740-find-distance-in-a-binary-tree](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1740-find-distance-in-a-binary-tree/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1971-find-if-path-exists-in-graph/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -313,11 +314,13 @@ Collection of LeetCode questions solved
 | [1267-count-servers-that-communicate](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
 | [1660-correct-a-binary-tree](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1660-correct-a-binary-tree/) | Medium |
 | [1740-find-distance-in-a-binary-tree](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1740-find-distance-in-a-binary-tree/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1971-find-if-path-exists-in-graph/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0130-surrounded-regions](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0130-surrounded-regions/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1971-find-if-path-exists-in-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2076-process-restricted-friend-requests/) | Hard |
 ## Treap
 | Problem Name | Difficulty |
@@ -387,6 +390,7 @@ Collection of LeetCode questions solved
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1971-find-if-path-exists-in-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2076-process-restricted-friend-requests/) | Hard |
 ## Counting Sort
 | Problem Name | Difficulty |

@@ -12,10 +12,8 @@ class Solution {
         }
         //now add connections
         for(int[] edge : edges ){
-            int rootX = find(edge[0]);
-            int rootY = find(edge[1]);
 
-            union(rootX, rootY);
+            union(edge[0], edge[1]);
 
         }
         return find(source) == find(destination);
@@ -31,6 +29,7 @@ class Solution {
         int rootX = find(x);
         int rootY = find(y);
 
+        if(rootX == rootY) return;
         if(size[rootX] < size[rootY]){
             parent[rootX] = rootY;
             size[rootY] += size[rootX];

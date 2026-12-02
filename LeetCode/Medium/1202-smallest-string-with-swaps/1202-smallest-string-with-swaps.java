@@ -4,6 +4,7 @@ class Solution {
 
     public String smallestStringWithSwaps( String s, List<List<Integer>> pairs) {
         int n = s.length();
+        //better optimisation is using the freq array instead of the priorty queue
 
         parent = new int[n];
         size = new int[n];
@@ -22,7 +23,7 @@ class Solution {
         // Step2 map of root -> min heap
         Map<Integer, PriorityQueue<Character>> hashmap = new HashMap<>();
 
-        // TODO: Populate the map
+        // Populate the map
         for(int i = 0; i < n; i++){
             char c = s.charAt(i);
             hashmap.computeIfAbsent(find(i), _ -> new PriorityQueue<>()).add(c);
@@ -31,8 +32,7 @@ class Solution {
         // Step 3: Reconstruct the string
         StringBuilder ans = new StringBuilder();
 
-        // TODO: Find the smallest available character
-        // for each index and append it to ans
+        // for each index find root and append it to ans
         for(int i = 0 ; i < n ; i++){
             ans.append(hashmap.get(find(i)).poll());
         }

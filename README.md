@@ -26,6 +26,7 @@ Collection of LeetCode questions solved
 | [0922-sort-array-by-parity-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0922-sort-array-by-parity-ii/) | Easy |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0961-n-repeated-element-in-size-2n-array/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0976-largest-perimeter-triangle/) | Easy |
+| [0990-satisfiability-of-equality-equations](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0990-satisfiability-of-equality-equations/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/0992-subarrays-with-k-different-integers/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1232-check-if-it-is-a-straight-line](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1232-check-if-it-is-a-straight-line/) | Easy |
@@ -82,6 +83,7 @@ Collection of LeetCode questions solved
 | [0520-detect-capital](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0520-detect-capital/) | Easy |
 | [0657-robot-return-to-origin](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0657-robot-return-to-origin/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0692-top-k-frequent-words/) | Medium |
+| [0990-satisfiability-of-equality-equations](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0990-satisfiability-of-equality-equations/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2024-maximize-the-confusion-of-an-exam/) | Medium |
@@ -332,6 +334,7 @@ Collection of LeetCode questions solved
 | ------- | ------- |
 | [0130-surrounded-regions](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0130-surrounded-regions/) | Medium |
 | [0684-redundant-connection](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0684-redundant-connection/) | Medium |
+| [0990-satisfiability-of-equality-equations](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0990-satisfiability-of-equality-equations/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1971-find-if-path-exists-in-graph/) | Easy |
@@ -405,6 +408,7 @@ Collection of LeetCode questions solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0684-redundant-connection](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0684-redundant-connection/) | Medium |
+| [0990-satisfiability-of-equality-equations](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0990-satisfiability-of-equality-equations/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1971-find-if-path-exists-in-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2076-process-restricted-friend-requests/) | Hard |
 ## Counting Sort

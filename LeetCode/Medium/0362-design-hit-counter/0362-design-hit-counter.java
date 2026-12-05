@@ -7,18 +7,14 @@ class HitCounter {
     
     public void hit(int timestamp) {
         //Records a hit that happened at timestamp (in seconds).
-        //main stuff
-
-        while( !deque.isEmpty() &&timestamp - deque.getFirst() >= 300){
-            deque.removeFirst();
-        }
         deque.offer(timestamp);
     }
     
     public int getHits(int timestamp) {
         // Returns the number of hits in the past 5 minutes from timestamp\
-        hit(timestamp);
-        deque.remove(timestamp);
+        while( !deque.isEmpty() &&timestamp - deque.getFirst() >= 300){
+            deque.removeFirst();
+        }
         return deque.size();
     }
 }

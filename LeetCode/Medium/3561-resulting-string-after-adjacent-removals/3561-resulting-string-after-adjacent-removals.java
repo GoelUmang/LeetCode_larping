@@ -1,32 +1,36 @@
 class Solution {
     public String resultingString(String s) {
-        //stack
-        //pop till the constraints allow so
-            //constrains are 
-            // (peek == peek - 1 or peek = peek + 1 or )
-        // return the s in rev
-        Stack<Character> stack = new Stack<>();
+        Deque<Character> stack = new ArrayDeque<>();
 
-        for(char c : s.toCharArray()){
-            //c - a // normalises to 1 - 26 
-            //-1 for prev and +1 for next
-            // + 26, so a - a - 1 = -1 hell nah 26 makes wrap 
-            // % 26 wrapping and then casting
-            char prevChar = (char) (((c - 'a' - 1 + 26) % 26) + 'a');
-            char nextChar = (char) (((c - 'a' + 1) % 26) + 'a');
-            //boolean flag = true;
-
-            if(!stack.isEmpty() && (stack.peek() == prevChar || stack.peek() == nextChar)){
+        for(int i = 0 ; i < s.length() ; i++){
+            //whiel check
+            char curr = s.charAt(i);
+            if(!stack.isEmpty() && check(stack.peek(), curr)){
                 stack.pop();
-                
+                continue;
             }
-            else stack.push(c);
+            stack.push(curr);
+            //push
         }
-        StringBuilder sb = new StringBuilder();
-        for(char c : stack){
-            sb.append(c);
+        
+        StringBuilder result = new StringBuilder();
+        while (!stack.isEmpty()) {
+            result.append(stack.removeLast());
         }
-        //sb.reverse();
-        return sb.toString();
+        return result.toString();
+    }
+
+    boolean check(char stackTop, char curr){
+        char prev, next;
+        //if curr is a ie 0 we need prev to be z;
+        if(curr == 'a'){
+            prev = 'z';
+        }else prev = (char)(curr - 1);
+
+        if(curr == 'z'){
+            next = 'a';
+        }else next = (char)(curr + 1);
+
+        return(stackTop == prev || stackTop == next);
     }
 }

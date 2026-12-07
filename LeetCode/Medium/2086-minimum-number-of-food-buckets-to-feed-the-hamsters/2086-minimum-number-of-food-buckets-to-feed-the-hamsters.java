@@ -7,22 +7,31 @@ class Solution {
         int n = hamsters.length();
         for(int i = 0 ; i < n ;i++){
             char c = sb.charAt(i);
-            if(c=='.')continue;
-            else{
-                if(i + 1 < n && sb.charAt(i+1) =='f'){
-                    continue;
-                }
-                else if (i - 1 > 0 && sb.charAt(i-1) =='f')continue;
-                else if(i + 1 < n && sb.charAt(i+1) == '.'){
-                    sb.setCharAt(i+1, 'f'); 
-                    i++;
+            //more elegant way
+            if(c == 'H'){
+                if(i + 1 < n && sb.charAt(i+1) == '.'){
                     minBucket++;
-                }
-                else if(i-1 >= 0 && sb.charAt(i-1) == '.'){
-                    sb.setCharAt(i-1, 'f'); 
+                    i+=2;
+                }else if(i-1 >= 0 && sb.charAt(i-1) == '.'){
                     minBucket++;
                 }else return -1;
             }
+            // if(c=='.')continue;
+            // else{
+            //     if(i + 1 < n && sb.charAt(i+1) =='f'){
+            //         continue;
+            //     }
+            //     else if (i - 1 > 0 && sb.charAt(i-1) =='f')continue;
+            //     else if(i + 1 < n && sb.charAt(i+1) == '.'){
+            //         sb.setCharAt(i+1, 'f'); 
+            //         i++;
+            //         minBucket++;
+            //     }
+            //     else if(i-1 >= 0 && sb.charAt(i-1) == '.'){
+            //         sb.setCharAt(i-1, 'f'); 
+            //         minBucket++;
+            //     }else return -1;
+            // }
         }
         return minBucket;
     }

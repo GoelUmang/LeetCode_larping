@@ -21,6 +21,7 @@ Collection of LeetCode questions solved
 | [0485-max-consecutive-ones](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0485-max-consecutive-ones/) | Easy |
 | [0487-max-consecutive-ones-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0487-max-consecutive-ones-ii/) | Medium |
 | [0531-lonely-pixel-i](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0531-lonely-pixel-i/) | Medium |
+| [0611-valid-triangle-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0611-valid-triangle-number/) | Medium |
 | [0645-set-mismatch](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0645-set-mismatch/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0692-top-k-frequent-words/) | Medium |
 | [0740-delete-and-earn](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0740-delete-and-earn/) | Medium |
@@ -71,6 +72,7 @@ Collection of LeetCode questions solved
 | [0056-merge-intervals](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0075-sort-colors/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [0611-valid-triangle-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0611-valid-triangle-number/) | Medium |
 | [0645-set-mismatch](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0645-set-mismatch/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0692-top-k-frequent-words/) | Medium |
 | [0922-sort-array-by-parity-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0922-sort-array-by-parity-ii/) | Easy |
@@ -206,6 +208,7 @@ Collection of LeetCode questions solved
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0611-valid-triangle-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0611-valid-triangle-number/) | Medium |
 | [0860-lemonade-change](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0860-lemonade-change/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0976-largest-perimeter-triangle/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
@@ -230,6 +233,7 @@ Collection of LeetCode questions solved
 | [0004-median-of-two-sorted-arrays](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/0004-median-of-two-sorted-arrays/) | Hard |
 | [0362-design-hit-counter](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0362-design-hit-counter/) | Medium |
 | [0367-valid-perfect-square](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0367-valid-perfect-square/) | Easy |
+| [0611-valid-triangle-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0611-valid-triangle-number/) | Medium |
 | [1201-ugly-number-iii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1201-ugly-number-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2024-maximize-the-confusion-of-an-exam/) | Medium |
@@ -288,6 +292,7 @@ Collection of LeetCode questions solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0075-sort-colors/) | Medium |
+| [0611-valid-triangle-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0611-valid-triangle-number/) | Medium |
 | [0922-sort-array-by-parity-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0922-sort-array-by-parity-ii/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3884-first-matching-character-from-both-ends/) | Easy |

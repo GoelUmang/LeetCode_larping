@@ -97,6 +97,7 @@ Collection of LeetCode questions solved
 | [0438-find-all-anagrams-in-a-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0459-repeated-substring-pattern](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0459-repeated-substring-pattern/) | Easy |
 | [0520-detect-capital](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0520-detect-capital/) | Easy |
+| [0536-construct-binary-tree-from-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0536-construct-binary-tree-from-string/) | Medium |
 | [0657-robot-return-to-origin](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0657-robot-return-to-origin/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0692-top-k-frequent-words/) | Medium |
 | [0990-satisfiability-of-equality-equations](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0990-satisfiability-of-equality-equations/) | Medium |
@@ -345,12 +346,14 @@ Collection of LeetCode questions solved
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0536-construct-binary-tree-from-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0536-construct-binary-tree-from-string/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0130-surrounded-regions](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0130-surrounded-regions/) | Medium |
 | [0463-island-perimeter](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0463-island-perimeter/) | Easy |
+| [0536-construct-binary-tree-from-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0536-construct-binary-tree-from-string/) | Medium |
 | [0684-redundant-connection](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0684-redundant-connection/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
@@ -421,12 +424,14 @@ Collection of LeetCode questions solved
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0536-construct-binary-tree-from-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0536-construct-binary-tree-from-string/) | Medium |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 | [1660-correct-a-binary-tree](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1660-correct-a-binary-tree/) | Medium |
 | [1740-find-distance-in-a-binary-tree](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1740-find-distance-in-a-binary-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0536-construct-binary-tree-from-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0536-construct-binary-tree-from-string/) | Medium |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 | [1660-correct-a-binary-tree](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1660-correct-a-binary-tree/) | Medium |
 | [1740-find-distance-in-a-binary-tree](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1740-find-distance-in-a-binary-tree/) | Medium |

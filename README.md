@@ -140,6 +140,7 @@ Collection of LeetCode questions solved
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0138-copy-list-with-random-pointer](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0138-copy-list-with-random-pointer/) | Medium |
 | [0187-repeated-dna-sequences](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0187-repeated-dna-sequences/) | Medium |
 | [0264-ugly-number-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0264-ugly-number-ii/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0438-find-all-anagrams-in-a-string/) | Medium |
@@ -397,6 +398,7 @@ Collection of LeetCode questions solved
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0138-copy-list-with-random-pointer](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0138-copy-list-with-random-pointer/) | Medium |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |

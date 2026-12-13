@@ -103,6 +103,7 @@ Collection of LeetCode questions solved
 | [0692-top-k-frequent-words](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0692-top-k-frequent-words/) | Medium |
 | [0990-satisfiability-of-equality-equations](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0990-satisfiability-of-equality-equations/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
+| [1844-replace-all-digits-with-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1844-replace-all-digits-with-characters/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2024-maximize-the-confusion-of-an-exam/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |

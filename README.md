@@ -197,6 +197,7 @@ Collection of LeetCode questions solved
 | [1137-n-th-tribonacci-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1137-n-th-tribonacci-number/) | Easy |
 | [1201-ugly-number-iii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1201-ugly-number-iii/) | Medium |
 | [1232-check-if-it-is-a-straight-line](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1232-check-if-it-is-a-straight-line/) | Easy |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1523-count-odd-numbers-in-an-interval-range/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2739-total-distance-traveled](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/2739-total-distance-traveled/) | Easy |
@@ -258,6 +259,7 @@ Collection of LeetCode questions solved
 | ------- | ------- |
 | [0187-repeated-dna-sequences](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0187-repeated-dna-sequences/) | Medium |
 | [0645-set-mismatch](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0645-set-mismatch/) | Easy |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3644-maximum-k-to-sort-a-permutation/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |

@@ -189,6 +189,7 @@ Collection of LeetCode questions solved
 | [0231-power-of-two](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0231-power-of-two/) | Easy |
 | [0263-ugly-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0263-ugly-number/) | Easy |
 | [0264-ugly-number-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0264-ugly-number-ii/) | Medium |
+| [0326-power-of-three](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0326-power-of-three/) | Easy |
 | [0367-valid-perfect-square](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0367-valid-perfect-square/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0492-construct-the-rectangle](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0492-construct-the-rectangle/) | Easy |
@@ -214,6 +215,7 @@ Collection of LeetCode questions solved
 | ------- | ------- |
 | [0050-powx-n](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0050-powx-n/) | Medium |
 | [0231-power-of-two](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0231-power-of-two/) | Easy |
+| [0326-power-of-three](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0326-power-of-three/) | Easy |
 | [0394-decode-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0394-decode-string/) | Medium |
 ## Geometry
 | Problem Name | Difficulty |

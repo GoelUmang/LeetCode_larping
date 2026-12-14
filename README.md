@@ -51,6 +51,7 @@ Collection of LeetCode questions solved
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1882-process-tasks-using-servers](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1882-process-tasks-using-servers/) | Medium |
 | [1929-concatenation-of-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1929-concatenation-of-array/) | Easy |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
@@ -182,6 +183,7 @@ Collection of LeetCode questions solved
 | [0531-lonely-pixel-i](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0531-lonely-pixel-i/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1275-find-winner-on-a-tic-tac-toe-game/) | Easy |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -308,6 +310,7 @@ Collection of LeetCode questions solved
 | [1137-n-th-tribonacci-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1137-n-th-tribonacci-number/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3693-climbing-stairs-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3693-climbing-stairs-ii/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Two Pointers

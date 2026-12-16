@@ -57,6 +57,7 @@ Collection of LeetCode questions solved
 | [2256-minimum-average-difference](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2301-match-substring-after-replacement/) | Hard |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2747-count-zero-request-servers/) | Medium |
@@ -212,6 +213,7 @@ Collection of LeetCode questions solved
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2180-count-integers-with-even-digit-sum](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/2180-count-integers-with-even-digit-sum/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/2520-count-the-digits-that-divide-a-number/) | Easy |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2739-total-distance-traveled](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/2739-total-distance-traveled/) | Easy |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
 | [3360-stone-removal-game](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3360-stone-removal-game/) | Easy |

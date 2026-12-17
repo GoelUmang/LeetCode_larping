@@ -202,6 +202,7 @@ Collection of LeetCode questions solved
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0492-construct-the-rectangle](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0492-construct-the-rectangle/) | Easy |
 | [0507-perfect-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0507-perfect-number/) | Easy |
+| [0509-fibonacci-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0509-fibonacci-number/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0976-largest-perimeter-triangle/) | Easy |
 | [1025-divisor-game](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1025-divisor-game/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1137-n-th-tribonacci-number/) | Easy |
@@ -229,6 +230,7 @@ Collection of LeetCode questions solved
 | [0231-power-of-two](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0231-power-of-two/) | Easy |
 | [0326-power-of-three](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0326-power-of-three/) | Easy |
 | [0394-decode-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0394-decode-string/) | Medium |
+| [0509-fibonacci-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0509-fibonacci-number/) | Easy |
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -313,6 +315,7 @@ Collection of LeetCode questions solved
 | [0198-house-robber](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0198-house-robber/) | Medium |
 | [0264-ugly-number-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0264-ugly-number-ii/) | Medium |
 | [0487-max-consecutive-ones-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0487-max-consecutive-ones-ii/) | Medium |
+| [0509-fibonacci-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0509-fibonacci-number/) | Easy |
 | [0740-delete-and-earn](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0740-delete-and-earn/) | Medium |
 | [1025-divisor-game](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1025-divisor-game/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1137-n-th-tribonacci-number/) | Easy |
@@ -351,6 +354,7 @@ Collection of LeetCode questions solved
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0509-fibonacci-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0509-fibonacci-number/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1137-n-th-tribonacci-number/) | Easy |
 ## Trie
 | Problem Name | Difficulty |

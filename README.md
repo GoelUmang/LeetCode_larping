@@ -51,6 +51,7 @@ Collection of LeetCode questions solved
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1882-process-tasks-using-servers](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1882-process-tasks-using-servers/) | Medium |
 | [1929-concatenation-of-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1929-concatenation-of-array/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Hard |
@@ -112,6 +113,7 @@ Collection of LeetCode questions solved
 | [1202-smallest-string-with-swaps](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1844-replace-all-digits-with-characters/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2024-maximize-the-confusion-of-an-exam/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -335,6 +337,7 @@ Collection of LeetCode questions solved
 | [0611-valid-triangle-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0611-valid-triangle-number/) | Medium |
 | [0922-sort-array-by-parity-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0922-sort-array-by-parity-ii/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3983-subsequence-after-one-replacement/) | Medium |
 ## Design

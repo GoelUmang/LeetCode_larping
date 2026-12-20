@@ -444,6 +444,7 @@ Collection of LeetCode questions solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0138-copy-list-with-random-pointer](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0138-copy-list-with-random-pointer/) | Medium |
+| [0237-delete-node-in-a-linked-list](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0237-delete-node-in-a-linked-list/) | Medium |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |

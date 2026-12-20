@@ -57,6 +57,7 @@ Collection of LeetCode questions solved
 | [1992-find-all-groups-of-farmland](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2301-match-substring-after-replacement/) | Hard |
@@ -388,6 +389,7 @@ Collection of LeetCode questions solved
 | [0394-decode-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0394-decode-string/) | Medium |
 | [0536-construct-binary-tree-from-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0536-construct-binary-tree-from-string/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0907-sum-of-subarray-minimums/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2104-sum-of-subarray-ranges/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -576,6 +578,7 @@ Collection of LeetCode questions solved
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/0084-largest-rectangle-in-histogram/) | Hard |
 | [0907-sum-of-subarray-minimums](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0907-sum-of-subarray-minimums/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2104-sum-of-subarray-ranges/) | Medium |
 ## Range Minimum/Maximum Query
 | Problem Name | Difficulty |
 | ------- | ------- |

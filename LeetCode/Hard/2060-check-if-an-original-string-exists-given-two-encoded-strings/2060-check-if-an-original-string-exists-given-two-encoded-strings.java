@@ -57,13 +57,15 @@ class Solution {
             if (recursion(i, j + 1, diff - 1))
                 return memo[i][j][idx] = true;
         }
+
         // Case 4: diff < 0 and s1[i] is a letter
         if (diff < 0 && i < n && Character.isLetter(s1[i])) {
             if (recursion(i + 1, j, diff + 1))
                 return memo[i][j][idx] = true;
         }
+
         // Case 5: diff == 0 and both are matching letters
-        if (diff == 0 && i < n && j < m && Character.isLetter(s1[i]) && s1[i] == s2[j]) {
+        if (diff == 0 && i < n && j < m && s1[i] == s2[j]) {
             if (recursion(i + 1, j + 1, diff))
                 return memo[i][j][idx] = true;
         }

@@ -118,6 +118,7 @@ Collection of LeetCode questions solved
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2024-maximize-the-confusion-of-an-exam/) | Medium |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2301-match-substring-after-replacement/) | Hard |
@@ -328,6 +329,7 @@ Collection of LeetCode questions solved
 | [1025-divisor-game](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1025-divisor-game/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1137-n-th-tribonacci-number/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |

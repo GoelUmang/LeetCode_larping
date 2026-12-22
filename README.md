@@ -104,6 +104,7 @@ Collection of LeetCode questions solved
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0091-decode-ways](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0091-decode-ways/) | Medium |
 | [0171-excel-sheet-column-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0171-excel-sheet-column-number/) | Easy |
 | [0187-repeated-dna-sequences](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0187-repeated-dna-sequences/) | Medium |
 | [0394-decode-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0394-decode-string/) | Medium |
@@ -323,6 +324,7 @@ Collection of LeetCode questions solved
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0091-decode-ways](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0091-decode-ways/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0152-maximum-product-subarray/) | Medium |
 | [0198-house-robber](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0198-house-robber/) | Medium |
 | [0264-ugly-number-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0264-ugly-number-ii/) | Medium |

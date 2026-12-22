@@ -99,6 +99,7 @@ Collection of LeetCode questions solved
 | [2567-minimum-score-by-changing-two-elements](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2747-count-zero-request-servers/) | Medium |
 | [3111-minimum-rectangles-to-cover-points](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3111-minimum-rectangles-to-cover-points/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## String
 | Problem Name | Difficulty |
@@ -124,6 +125,7 @@ Collection of LeetCode questions solved
 | [2301-match-substring-after-replacement](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2301-match-substring-after-replacement/) | Hard |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3983-subsequence-after-one-replacement/) | Medium |
@@ -185,6 +187,7 @@ Collection of LeetCode questions solved
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2747-count-zero-request-servers/) | Medium |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2870-minimum-number-of-operations-to-make-array-empty/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3737-count-subarrays-with-majority-element-i/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
@@ -253,6 +256,7 @@ Collection of LeetCode questions solved
 | [2567-minimum-score-by-changing-two-elements](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2870-minimum-number-of-operations-to-make-array-empty/) | Medium |
 | [3111-minimum-rectangles-to-cover-points](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3111-minimum-rectangles-to-cover-points/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
@@ -362,6 +366,7 @@ Collection of LeetCode questions solved
 | [1748-sum-of-unique-elements](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1748-sum-of-unique-elements/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2870-minimum-number-of-operations-to-make-array-empty/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3737-count-subarrays-with-majority-element-i/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |

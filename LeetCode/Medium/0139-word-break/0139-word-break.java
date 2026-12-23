@@ -18,18 +18,18 @@ class Solution {
         if(i == len) return true;
 
         //unsuccessfull base case
-        if(i > len) return false;
+        //if(i > len) return false;
 
         //memo
         if(memo[i] != null){
             return memo[i];
         }
-        Boolean matches = false ;
+        
         for(String str : wordDict){
-            if(s.startsWith(str, i)){
-                matches = matches || dp(i + str.length());
+            if(s.startsWith(str, i) && dp(i + str.length())){
+                return memo[i] = true;
             }
         }
-        return memo[i] = matches;
+        return memo[i] = false;
     }
 }

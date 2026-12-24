@@ -215,6 +215,7 @@ Collection of LeetCode questions solved
 | [0231-power-of-two](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0231-power-of-two/) | Easy |
 | [0263-ugly-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0263-ugly-number/) | Easy |
 | [0264-ugly-number-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0264-ugly-number-ii/) | Medium |
+| [0319-bulb-switcher](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0319-bulb-switcher/) | Medium |
 | [0326-power-of-three](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0326-power-of-three/) | Easy |
 | [0367-valid-perfect-square](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0367-valid-perfect-square/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -515,6 +516,7 @@ Collection of LeetCode questions solved
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0319-bulb-switcher/) | Medium |
 | [1025-divisor-game](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1025-divisor-game/) | Easy |
 ## Game Theory
 | Problem Name | Difficulty |

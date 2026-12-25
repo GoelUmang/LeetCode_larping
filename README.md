@@ -251,6 +251,7 @@ Collection of LeetCode questions solved
 | [0326-power-of-three](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0326-power-of-three/) | Easy |
 | [0394-decode-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0394-decode-string/) | Medium |
 | [0509-fibonacci-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0509-fibonacci-number/) | Easy |
+| [0776-split-bst](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0776-split-bst/) | Medium |
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -495,6 +496,7 @@ Collection of LeetCode questions solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0536-construct-binary-tree-from-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0536-construct-binary-tree-from-string/) | Medium |
+| [0776-split-bst](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0776-split-bst/) | Medium |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 | [1660-correct-a-binary-tree](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1660-correct-a-binary-tree/) | Medium |
 | [1740-find-distance-in-a-binary-tree](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1740-find-distance-in-a-binary-tree/) | Medium |
@@ -502,6 +504,7 @@ Collection of LeetCode questions solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0536-construct-binary-tree-from-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0536-construct-binary-tree-from-string/) | Medium |
+| [0776-split-bst](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0776-split-bst/) | Medium |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 | [1660-correct-a-binary-tree](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1660-correct-a-binary-tree/) | Medium |
 | [1740-find-distance-in-a-binary-tree](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1740-find-distance-in-a-binary-tree/) | Medium |
@@ -611,4 +614,8 @@ Collection of LeetCode questions solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0139-word-break/) | Medium |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0776-split-bst](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0776-split-bst/) | Medium |
 <!---LeetCode Topics End-->

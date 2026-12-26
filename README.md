@@ -79,6 +79,7 @@ Collection of LeetCode questions solved
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/4034-minimum-bishop-moves-to-reach-target/) | Medium |
@@ -104,6 +105,7 @@ Collection of LeetCode questions solved
 | [3111-minimum-rectangles-to-cover-points](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3111-minimum-rectangles-to-cover-points/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -164,6 +166,7 @@ Collection of LeetCode questions solved
 | [2739-total-distance-traveled](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/2739-total-distance-traveled/) | Easy |
 | [3360-stone-removal-game](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -197,6 +200,7 @@ Collection of LeetCode questions solved
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2870-minimum-number-of-operations-to-make-array-empty/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3737-count-subarrays-with-majority-element-i/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |

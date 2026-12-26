@@ -61,6 +61,7 @@ Collection of LeetCode questions solved
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2104-sum-of-subarray-ranges/) | Medium |
+| [2140-solving-questions-with-brainpower](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2140-solving-questions-with-brainpower/) | Medium |
 | [2256-minimum-average-difference](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2301-match-substring-after-replacement/) | Hard |
@@ -356,6 +357,7 @@ Collection of LeetCode questions solved
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2140-solving-questions-with-brainpower](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2140-solving-questions-with-brainpower/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3693-climbing-stairs-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3693-climbing-stairs-ii/) | Medium |

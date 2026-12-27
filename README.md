@@ -15,6 +15,7 @@ Collection of LeetCode questions solved
 | [0139-word-break](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0139-word-break/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0152-maximum-product-subarray/) | Medium |
 | [0198-house-robber](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0198-house-robber/) | Medium |
+| [0322-coin-change](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0322-coin-change/) | Medium |
 | [0362-design-hit-counter](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0362-design-hit-counter/) | Medium |
 | [0377-combination-sum-iv](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0377-combination-sum-iv/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
@@ -348,6 +349,7 @@ Collection of LeetCode questions solved
 | [0152-maximum-product-subarray](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0152-maximum-product-subarray/) | Medium |
 | [0198-house-robber](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0198-house-robber/) | Medium |
 | [0264-ugly-number-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0264-ugly-number-ii/) | Medium |
+| [0322-coin-change](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0322-coin-change/) | Medium |
 | [0377-combination-sum-iv](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0377-combination-sum-iv/) | Medium |
 | [0487-max-consecutive-ones-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0487-max-consecutive-ones-ii/) | Medium |
 | [0509-fibonacci-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0509-fibonacci-number/) | Easy |
@@ -448,6 +450,7 @@ Collection of LeetCode questions solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0130-surrounded-regions](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0130-surrounded-regions/) | Medium |
+| [0322-coin-change](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0322-coin-change/) | Medium |
 | [0463-island-perimeter](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0463-island-perimeter/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0684-redundant-connection](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0684-redundant-connection/) | Medium |
@@ -632,4 +635,12 @@ Collection of LeetCode questions solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0776-split-bst](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0776-split-bst/) | Medium |
+## Knapsack Problem
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0322-coin-change](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0322-coin-change/) | Medium |
+## Complete Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0322-coin-change](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0322-coin-change/) | Medium |
 <!---LeetCode Topics End-->

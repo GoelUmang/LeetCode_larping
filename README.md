@@ -224,6 +224,7 @@ Collection of LeetCode questions solved
 | [0231-power-of-two](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0231-power-of-two/) | Easy |
 | [0263-ugly-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0263-ugly-number/) | Easy |
 | [0264-ugly-number-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0264-ugly-number-ii/) | Medium |
+| [0279-perfect-squares](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0279-perfect-squares/) | Medium |
 | [0319-bulb-switcher](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0319-bulb-switcher/) | Medium |
 | [0326-power-of-three](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0326-power-of-three/) | Easy |
 | [0367-valid-perfect-square](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0367-valid-perfect-square/) | Easy |
@@ -349,6 +350,7 @@ Collection of LeetCode questions solved
 | [0152-maximum-product-subarray](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0152-maximum-product-subarray/) | Medium |
 | [0198-house-robber](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0198-house-robber/) | Medium |
 | [0264-ugly-number-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0264-ugly-number-ii/) | Medium |
+| [0279-perfect-squares](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0279-perfect-squares/) | Medium |
 | [0322-coin-change](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0322-coin-change/) | Medium |
 | [0377-combination-sum-iv](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0377-combination-sum-iv/) | Medium |
 | [0487-max-consecutive-ones-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0487-max-consecutive-ones-ii/) | Medium |
@@ -450,6 +452,7 @@ Collection of LeetCode questions solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0130-surrounded-regions](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0130-surrounded-regions/) | Medium |
+| [0279-perfect-squares](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0279-perfect-squares/) | Medium |
 | [0322-coin-change](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0322-coin-change/) | Medium |
 | [0463-island-perimeter](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0463-island-perimeter/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0672-bulb-switcher-ii/) | Medium |
@@ -638,9 +641,11 @@ Collection of LeetCode questions solved
 ## Knapsack Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0279-perfect-squares](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0279-perfect-squares/) | Medium |
 | [0322-coin-change](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0322-coin-change/) | Medium |
 ## Complete Knapsack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0279-perfect-squares](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0279-perfect-squares/) | Medium |
 | [0322-coin-change](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0322-coin-change/) | Medium |
 <!---LeetCode Topics End-->

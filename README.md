@@ -55,6 +55,7 @@ Collection of LeetCode questions solved
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1748-sum-of-unique-elements](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1748-sum-of-unique-elements/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1752-check-if-array-is-sorted-and-rotated/) | Easy |
+| [1874-minimize-product-sum-of-two-arrays](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1874-minimize-product-sum-of-two-arrays/) | Medium |
 | [1882-process-tasks-using-servers](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1882-process-tasks-using-servers/) | Medium |
 | [1929-concatenation-of-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1929-concatenation-of-array/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -103,6 +104,7 @@ Collection of LeetCode questions solved
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1491-average-salary-excluding-the-minimum-and-maximum-salary/) | Easy |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/GoelUmang/LeetCode_larping/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
+| [1874-minimize-product-sum-of-two-arrays](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1874-minimize-product-sum-of-two-arrays/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2747-count-zero-request-servers/) | Medium |
 | [3111-minimum-rectangles-to-cover-points](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3111-minimum-rectangles-to-cover-points/) | Medium |
@@ -276,6 +278,7 @@ Collection of LeetCode questions solved
 | [0611-valid-triangle-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0611-valid-triangle-number/) | Medium |
 | [0860-lemonade-change](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0860-lemonade-change/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0976-largest-perimeter-triangle/) | Easy |
+| [1874-minimize-product-sum-of-two-arrays](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1874-minimize-product-sum-of-two-arrays/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2870-minimum-number-of-operations-to-make-array-empty/) | Medium |

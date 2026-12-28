@@ -18,7 +18,7 @@ class Solution {
         if(memo[i] != -1) return memo[i];
 
         int ans = n+1;
-        for (int j = 1; j * j <= n; j++) {
+        for (int j = 1; j * j <= n - i; j++) {
             int newSum = i + j*j;
             int childAnswer = dp(newSum);
 

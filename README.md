@@ -69,6 +69,7 @@ Collection of LeetCode questions solved
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
+| [2707-extra-characters-in-a-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2707-extra-characters-in-a-string/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2747-count-zero-request-servers/) | Medium |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2870-minimum-number-of-operations-to-make-array-empty/) | Medium |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
@@ -134,6 +135,7 @@ Collection of LeetCode questions solved
 | [2262-total-appeal-of-a-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2301-match-substring-after-replacement/) | Hard |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
+| [2707-extra-characters-in-a-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2707-extra-characters-in-a-string/) | Medium |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -200,6 +202,7 @@ Collection of LeetCode questions solved
 | [2295-replace-elements-in-an-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2301-match-substring-after-replacement/) | Hard |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
+| [2707-extra-characters-in-a-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2707-extra-characters-in-a-string/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2747-count-zero-request-servers/) | Medium |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2870-minimum-number-of-operations-to-make-array-empty/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -367,6 +370,7 @@ Collection of LeetCode questions solved
 | [2140-solving-questions-with-brainpower](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2140-solving-questions-with-brainpower/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [2466-count-ways-to-build-good-strings](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2466-count-ways-to-build-good-strings/) | Medium |
+| [2707-extra-characters-in-a-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2707-extra-characters-in-a-string/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3693-climbing-stairs-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3693-climbing-stairs-ii/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
@@ -410,6 +414,7 @@ Collection of LeetCode questions solved
 | ------- | ------- |
 | [0139-word-break](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0139-word-break/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0692-top-k-frequent-words/) | Medium |
+| [2707-extra-characters-in-a-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2707-extra-characters-in-a-string/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |

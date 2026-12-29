@@ -77,6 +77,7 @@ Collection of LeetCode questions solved
 | [3111-minimum-rectangles-to-cover-points](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3111-minimum-rectangles-to-cover-points/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3364-minimum-positive-sum-subarray/) | Easy |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3693-climbing-stairs-ii/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -321,6 +322,7 @@ Collection of LeetCode questions solved
 | [0645-set-mismatch](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0645-set-mismatch/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0672-bulb-switcher-ii/) | Medium |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3644-maximum-k-to-sort-a-permutation/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -376,6 +378,7 @@ Collection of LeetCode questions solved
 | [2466-count-ways-to-build-good-strings](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2466-count-ways-to-build-good-strings/) | Medium |
 | [2707-extra-characters-in-a-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2707-extra-characters-in-a-string/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3693-climbing-stairs-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3693-climbing-stairs-ii/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
@@ -570,6 +573,7 @@ Collection of LeetCode questions solved
 | [1971-find-if-path-exists-in-graph](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1971-find-if-path-exists-in-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -658,4 +662,12 @@ Collection of LeetCode questions solved
 | ------- | ------- |
 | [0279-perfect-squares](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0279-perfect-squares/) | Medium |
 | [0322-coin-change](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0322-coin-change/) | Medium |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 <!---LeetCode Topics End-->

@@ -86,6 +86,7 @@ Collection of LeetCode questions solved
 | [3842-toggle-light-bulbs](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/4034-minimum-bishop-moves-to-reach-target/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -520,6 +521,7 @@ Collection of LeetCode questions solved
 | [3364-minimum-positive-sum-subarray](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3364-minimum-positive-sum-subarray/) | Easy |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3737-count-subarrays-with-majority-element-i/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |

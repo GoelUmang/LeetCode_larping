@@ -60,6 +60,7 @@ Collection of LeetCode questions solved
 | [1929-concatenation-of-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1929-concatenation-of-array/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2104-sum-of-subarray-ranges/) | Medium |
@@ -133,6 +134,7 @@ Collection of LeetCode questions solved
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2024-maximize-the-confusion-of-an-exam/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -202,6 +204,7 @@ Collection of LeetCode questions solved
 | [1740-find-distance-in-a-binary-tree](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1740-find-distance-in-a-binary-tree/) | Medium |
 | [1748-sum-of-unique-elements](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1748-sum-of-unique-elements/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2301-match-substring-after-replacement/) | Hard |
@@ -407,6 +410,7 @@ Collection of LeetCode questions solved
 | [1603-design-parking-system](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1603-design-parking-system/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1748-sum-of-unique-elements/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2870-minimum-number-of-operations-to-make-array-empty/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3737-count-subarrays-with-majority-element-i/) | Medium |

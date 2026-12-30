@@ -455,6 +455,7 @@ Collection of LeetCode questions solved
 | [0536-construct-binary-tree-from-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0536-construct-binary-tree-from-string/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0684-redundant-connection](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0684-redundant-connection/) | Medium |
+| [0841-keys-and-rooms](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0841-keys-and-rooms/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1319-number-of-operations-to-make-network-connected/) | Medium |
@@ -473,6 +474,7 @@ Collection of LeetCode questions solved
 | [0463-island-perimeter](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0463-island-perimeter/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0684-redundant-connection](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0684-redundant-connection/) | Medium |
+| [0841-keys-and-rooms](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0841-keys-and-rooms/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1319-number-of-operations-to-make-network-connected/) | Medium |
@@ -572,6 +574,7 @@ Collection of LeetCode questions solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0684-redundant-connection](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0684-redundant-connection/) | Medium |
+| [0841-keys-and-rooms](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0841-keys-and-rooms/) | Medium |
 | [0990-satisfiability-of-equality-equations](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0990-satisfiability-of-equality-equations/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1971-find-if-path-exists-in-graph/) | Easy |

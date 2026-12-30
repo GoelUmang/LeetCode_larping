@@ -453,6 +453,7 @@ Collection of LeetCode questions solved
 | [0130-surrounded-regions](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0130-surrounded-regions/) | Medium |
 | [0463-island-perimeter](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0463-island-perimeter/) | Easy |
 | [0536-construct-binary-tree-from-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0536-construct-binary-tree-from-string/) | Medium |
+| [0547-number-of-provinces](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0547-number-of-provinces/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0684-redundant-connection](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0684-redundant-connection/) | Medium |
 | [0841-keys-and-rooms](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0841-keys-and-rooms/) | Medium |
@@ -472,6 +473,7 @@ Collection of LeetCode questions solved
 | [0279-perfect-squares](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0279-perfect-squares/) | Medium |
 | [0322-coin-change](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0322-coin-change/) | Medium |
 | [0463-island-perimeter](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0463-island-perimeter/) | Easy |
+| [0547-number-of-provinces](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0547-number-of-provinces/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0684-redundant-connection](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0684-redundant-connection/) | Medium |
 | [0841-keys-and-rooms](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0841-keys-and-rooms/) | Medium |
@@ -486,6 +488,7 @@ Collection of LeetCode questions solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0130-surrounded-regions](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0130-surrounded-regions/) | Medium |
+| [0547-number-of-provinces](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0684-redundant-connection/) | Medium |
 | [0990-satisfiability-of-equality-equations](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0990-satisfiability-of-equality-equations/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
@@ -573,6 +576,7 @@ Collection of LeetCode questions solved
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0547-number-of-provinces](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0684-redundant-connection/) | Medium |
 | [0841-keys-and-rooms](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0841-keys-and-rooms/) | Medium |
 | [0990-satisfiability-of-equality-equations](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0990-satisfiability-of-equality-equations/) | Medium |

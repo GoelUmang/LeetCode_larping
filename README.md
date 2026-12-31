@@ -458,6 +458,7 @@ Collection of LeetCode questions solved
 | [0547-number-of-provinces](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0547-number-of-provinces/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0684-redundant-connection](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0684-redundant-connection/) | Medium |
+| [0742-closest-leaf-in-a-binary-tree](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0742-closest-leaf-in-a-binary-tree/) | Medium |
 | [0841-keys-and-rooms](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0841-keys-and-rooms/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -479,6 +480,7 @@ Collection of LeetCode questions solved
 | [0547-number-of-provinces](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0547-number-of-provinces/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0684-redundant-connection](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0684-redundant-connection/) | Medium |
+| [0742-closest-leaf-in-a-binary-tree](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0742-closest-leaf-in-a-binary-tree/) | Medium |
 | [0841-keys-and-rooms](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0841-keys-and-rooms/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -542,6 +544,7 @@ Collection of LeetCode questions solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0536-construct-binary-tree-from-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0536-construct-binary-tree-from-string/) | Medium |
+| [0742-closest-leaf-in-a-binary-tree](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0742-closest-leaf-in-a-binary-tree/) | Medium |
 | [0776-split-bst](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0776-split-bst/) | Medium |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 | [1660-correct-a-binary-tree](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1660-correct-a-binary-tree/) | Medium |
@@ -550,6 +553,7 @@ Collection of LeetCode questions solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0536-construct-binary-tree-from-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0536-construct-binary-tree-from-string/) | Medium |
+| [0742-closest-leaf-in-a-binary-tree](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0742-closest-leaf-in-a-binary-tree/) | Medium |
 | [0776-split-bst](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0776-split-bst/) | Medium |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 | [1660-correct-a-binary-tree](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1660-correct-a-binary-tree/) | Medium |

@@ -458,6 +458,7 @@ Collection of LeetCode questions solved
 | [0684-redundant-connection](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0684-redundant-connection/) | Medium |
 | [0841-keys-and-rooms](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0841-keys-and-rooms/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1267-count-servers-that-communicate](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
@@ -478,6 +479,7 @@ Collection of LeetCode questions solved
 | [0684-redundant-connection](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0684-redundant-connection/) | Medium |
 | [0841-keys-and-rooms](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0841-keys-and-rooms/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1267-count-servers-that-communicate](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1660-correct-a-binary-tree](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1660-correct-a-binary-tree/) | Medium |
@@ -580,6 +582,7 @@ Collection of LeetCode questions solved
 | [0684-redundant-connection](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0684-redundant-connection/) | Medium |
 | [0841-keys-and-rooms](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0841-keys-and-rooms/) | Medium |
 | [0990-satisfiability-of-equality-equations](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0990-satisfiability-of-equality-equations/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1791-find-center-of-star-graph](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1791-find-center-of-star-graph/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1971-find-if-path-exists-in-graph/) | Easy |
@@ -677,9 +680,14 @@ Collection of LeetCode questions solved
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Bitmask
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 <!---LeetCode Topics End-->

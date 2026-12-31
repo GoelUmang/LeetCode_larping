@@ -68,6 +68,7 @@ Collection of LeetCode questions solved
 | [2256-minimum-average-difference](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2301-match-substring-after-replacement/) | Hard |
+| [2473-minimum-cost-to-buy-apples](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2473-minimum-cost-to-buy-apples/) | Medium |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
@@ -434,6 +435,7 @@ Collection of LeetCode questions solved
 | [0692-top-k-frequent-words](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0692-top-k-frequent-words/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1882-process-tasks-using-servers](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1882-process-tasks-using-servers/) | Medium |
+| [2473-minimum-cost-to-buy-apples](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2473-minimum-cost-to-buy-apples/) | Medium |
 ## Bucket Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -588,6 +590,7 @@ Collection of LeetCode questions solved
 | [1971-find-if-path-exists-in-graph](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1971-find-if-path-exists-in-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Hard |
+| [2473-minimum-cost-to-buy-apples](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2473-minimum-cost-to-buy-apples/) | Medium |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Counting Sort
 | Problem Name | Difficulty |
@@ -690,4 +693,8 @@ Collection of LeetCode questions solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## Shortest Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2473-minimum-cost-to-buy-apples](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2473-minimum-cost-to-buy-apples/) | Medium |
 <!---LeetCode Topics End-->

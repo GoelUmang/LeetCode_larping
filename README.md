@@ -581,6 +581,7 @@ Collection of LeetCode questions solved
 | [0841-keys-and-rooms](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0841-keys-and-rooms/) | Medium |
 | [0990-satisfiability-of-equality-equations](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0990-satisfiability-of-equality-equations/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/1319-number-of-operations-to-make-network-connected/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1791-find-center-of-star-graph/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1971-find-if-path-exists-in-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Hard |

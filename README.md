@@ -307,6 +307,7 @@ Collection of LeetCode questions solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Hard/0004-median-of-two-sorted-arrays/) | Hard |
+| [0278-first-bad-version](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0278-first-bad-version/) | Easy |
 | [0362-design-hit-counter](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0362-design-hit-counter/) | Medium |
 | [0367-valid-perfect-square](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0367-valid-perfect-square/) | Easy |
 | [0611-valid-triangle-number](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0611-valid-triangle-number/) | Medium |
@@ -701,4 +702,8 @@ Collection of LeetCode questions solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2473-minimum-cost-to-buy-apples](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2473-minimum-cost-to-buy-apples/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->

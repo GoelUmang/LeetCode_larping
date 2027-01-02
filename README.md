@@ -215,6 +215,7 @@ Collection of LeetCode questions solved
 | [2707-extra-characters-in-a-string](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2707-extra-characters-in-a-string/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2747-count-zero-request-servers/) | Medium |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2870-minimum-number-of-operations-to-make-array-empty/) | Medium |
+| [3063-linked-list-frequency](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3063-linked-list-frequency/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
@@ -416,6 +417,7 @@ Collection of LeetCode questions solved
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2870-minimum-number-of-operations-to-make-array-empty/) | Medium |
+| [3063-linked-list-frequency](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3063-linked-list-frequency/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/3737-count-subarrays-with-majority-element-i/) | Medium |
 ## Memoization
@@ -527,6 +529,7 @@ Collection of LeetCode questions solved
 | [0138-copy-list-with-random-pointer](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0138-copy-list-with-random-pointer/) | Medium |
 | [0237-delete-node-in-a-linked-list](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/0237-delete-node-in-a-linked-list/) | Medium |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Medium/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
+| [3063-linked-list-frequency](https://github.com/GoelUmang/LeetCode_larping/tree/main/LeetCode/Easy/3063-linked-list-frequency/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
